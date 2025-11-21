@@ -29,6 +29,9 @@ dependencies:
   android_alarm_manager_plus: ^5.0.0
   awesome_notifications: ^0.10.1
   shared_preferences: ^2.5.3
+  dio: ^5.9.0
+  vibration: ^3.1.4
+  audioplayers: ^6.5.1
 
 dev_dependencies:
   flutter_test:
